@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-11-30T08:23:24+05:00",
+ "updated_at": "2026-11-30T12:12:38+05:00",
  "sources": {
   "cassation:7kas:total": {
    "counts": [
@@ -100,25 +100,25 @@
   }
  },
  "last_run": {
-  "at": "2026-11-30T08:23:24",
+  "at": "2026-11-30T12:12:38",
   "alerts": [],
-  "requests_ok": 5,
+  "requests_ok": 4,
   "requests_failed": 1,
   "requests_retried": 0,
   "cards_breaker_skipped": 14,
   "cards_breaker_unrequested": 9,
   "cards_breaker_recovered": 0,
-  "cards_blocked": 5,
-  "cards_read": 0,
+  "cards_blocked": 3,
+  "cards_read": 1,
   "cards_planned": 20,
-  "cards_read_today": 307,
+  "cards_read_today": 308,
   "cards_planned_today": 328,
-  "daily_attempts": 3,
+  "daily_attempts": 4,
   "instances": {
    "first_instance": {
-    "read": 0,
+    "read": 1,
     "planned": 20,
-    "read_today": 260,
+    "read_today": 261,
     "planned_today": 281
    },
    "appeal": {
@@ -135,27 +135,27 @@
    }
   },
   "latency": {
-   "n": 5,
-   "p50": 17.7,
-   "p90": 20.7,
-   "max": 20.7
+   "n": 4,
+   "p50": 15.4,
+   "p90": 16.8,
+   "max": 16.8
   },
   "failure_latency": {
    "http_504": {
     "n": 1,
-    "p50": 30.4,
-    "p90": 30.4,
-    "max": 30.4
+    "p50": 30.2,
+    "p90": 30.2,
+    "max": 30.2
    },
    "portal_placeholder": {
-    "n": 5,
-    "p50": 17.7,
-    "p90": 20.7,
-    "max": 20.7
+    "n": 3,
+    "p50": 16.2,
+    "p90": 16.8,
+    "max": 16.8
    }
   },
   "fail_kinds": {
-   "portal_placeholder": 5,
+   "portal_placeholder": 3,
    "http_504": 1,
    "breaker": 5
   },
@@ -187,7 +187,7 @@
      "deferred_remaining": 10,
      "deferred_recovered": 0,
      "cooldown_seconds": 180.0,
-     "next_probe_in_seconds": 76.6
+     "next_probe_in_seconds": 105.5
     }
    ]
   },
@@ -195,8 +195,8 @@
   "courts_with_unrequested": 1,
   "courts_outage": 0,
   "cards_unreachable": 9,
-  "cards_unread_other": 11,
-  "run_deadline_seconds": 3300.0,
+  "cards_unread_other": 10,
+  "run_deadline_seconds": 1500.0,
   "run_deadline_reached": false
  },
  "act_publication_watch": {
@@ -2471,7 +2471,7 @@
     "key": "kalininsky--tum.sudrf.ru|1|2-6968/2025|30.10.2025",
     "number": "2-6968/2025",
     "next_check_at": "2026-11-28",
-    "reason": "portal_placeholder"
+    "reason": "daily_retry_limit"
    },
    {
     "key": "kalininsky--tum.sudrf.ru|1|2-3014/2026|05.08.2026",
@@ -5167,7 +5167,7 @@
  "parsing_backlog": {
   "date": "2026-11-30",
   "region": "tyumen",
-  "cards_unread": 20,
+  "cards_unread": 19,
   "fi_without_card": 32,
   "candidates_pending": 0,
   "acts_unread": 3,
@@ -5202,7 +5202,7 @@
     "reasons": [
      "writ"
     ],
-    "reason": "portal_placeholder"
+    "reason": "daily_retry_limit"
    },
    {
     "key": "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=249677699&case_uid=aabee357-9aef-4fd9-a805-24eeb2d7f655&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -5276,7 +5276,7 @@
    },
    "first_instance|https://kalininsky--tum.sudrf.ru/modules.php?case_id=229791668&case_uid=87d3993e-6c8d-401e-a27f-41efd0b864d3&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "portal_placeholder"
+    "reason": "daily_retry_limit"
    },
    "first_instance|https://kalininsky--tum.sudrf.ru/modules.php?case_id=244788774&case_uid=40616bcd-ed94-4542-8a17-d378bdcd5c40&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
