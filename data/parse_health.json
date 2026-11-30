@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-11-30T12:12:38+05:00",
+ "updated_at": "2026-11-30T16:18:42+05:00",
  "sources": {
   "cassation:7kas:total": {
    "counts": [
@@ -100,25 +100,25 @@
   }
  },
  "last_run": {
-  "at": "2026-11-30T12:12:38",
+  "at": "2026-11-30T16:18:42",
   "alerts": [],
-  "requests_ok": 4,
-  "requests_failed": 1,
+  "requests_ok": 14,
+  "requests_failed": 4,
   "requests_retried": 0,
-  "cards_breaker_skipped": 14,
-  "cards_breaker_unrequested": 9,
+  "cards_breaker_skipped": 0,
+  "cards_breaker_unrequested": 0,
   "cards_breaker_recovered": 0,
-  "cards_blocked": 3,
-  "cards_read": 1,
-  "cards_planned": 20,
-  "cards_read_today": 308,
+  "cards_blocked": 1,
+  "cards_read": 13,
+  "cards_planned": 19,
+  "cards_read_today": 321,
   "cards_planned_today": 328,
-  "daily_attempts": 4,
+  "daily_attempts": 5,
   "instances": {
    "first_instance": {
-    "read": 1,
-    "planned": 20,
-    "read_today": 261,
+    "read": 13,
+    "planned": 19,
+    "read_today": 274,
     "planned_today": 281
    },
    "appeal": {
@@ -135,67 +135,55 @@
    }
   },
   "latency": {
-   "n": 4,
-   "p50": 15.4,
-   "p90": 16.8,
-   "max": 16.8
+   "n": 14,
+   "p50": 17.8,
+   "p90": 21.3,
+   "max": 29.6
   },
   "failure_latency": {
    "http_504": {
-    "n": 1,
-    "p50": 30.2,
-    "p90": 30.2,
-    "max": 30.2
+    "n": 3,
+    "p50": 30.1,
+    "p90": 30.3,
+    "max": 30.3
    },
    "portal_placeholder": {
-    "n": 3,
-    "p50": 16.2,
-    "p90": 16.8,
-    "max": 16.8
+    "n": 1,
+    "p50": 29.6,
+    "p90": 29.6,
+    "max": 29.6
+   },
+   "read_timeout": {
+    "n": 1,
+    "p50": 65.2,
+    "p90": 65.2,
+    "max": 65.2
    }
   },
   "fail_kinds": {
-   "portal_placeholder": 3,
-   "http_504": 1,
-   "breaker": 5
+   "http_504": 3,
+   "read_timeout": 1,
+   "portal_placeholder": 1
   },
   "breaker": {
    "mode": "time",
-   "opened_hosts": 1,
-   "open_hosts": 1,
+   "opened_hosts": 0,
+   "open_hosts": 0,
    "recovered_hosts": 0,
-   "deferred_total": 10,
-   "deferred_remaining": 10,
+   "deferred_total": 0,
+   "deferred_remaining": 0,
    "deferred_recovered": 0,
    "probes": 0,
    "probe_successes": 0,
    "probe_failures": 0,
-   "by_kind": {
-    "portal_placeholder": 1
-   },
-   "hosts": [
-    {
-     "host": "centralny--tum.sudrf.ru",
-     "state": "open",
-     "kind": "portal_placeholder",
-     "family": "portal_outage",
-     "reason": "вместо карточки пришла заглушка портала",
-     "preopened": false,
-     "skipped": 14,
-     "probes": 0,
-     "deferred_total": 10,
-     "deferred_remaining": 10,
-     "deferred_recovered": 0,
-     "cooldown_seconds": 180.0,
-     "next_probe_in_seconds": 105.5
-    }
-   ]
+   "by_kind": {},
+   "hosts": []
   },
-  "courts_unavailable": 1,
-  "courts_with_unrequested": 1,
+  "courts_unavailable": 0,
+  "courts_with_unrequested": 0,
   "courts_outage": 0,
-  "cards_unreachable": 9,
-  "cards_unread_other": 10,
+  "cards_unreachable": 0,
+  "cards_unread_other": 6,
   "run_deadline_seconds": 1500.0,
   "run_deadline_reached": false
  },
@@ -734,11 +722,11 @@
  "fi_act_publication_watch": {
   "date": "2026-11-30",
   "region": "tyumen",
-  "waiting": 186,
+  "waiting": 187,
   "due": 3,
   "planned": 3,
-  "read": 0,
-  "unread": 3,
+  "read": 2,
+  "unread": 1,
   "published": 0,
   "backfilled": 0,
   "unplanned": 5,
@@ -2028,7 +2016,7 @@
     "key": "centralny--tum.sudrf.ru|1540005|1|2-9010/2026|2026-11-02",
     "number": "2-9010/2026",
     "next_check_at": "2026-11-30",
-    "reason": "breaker"
+    "reason": "checked"
    },
    {
     "key": "tumensky--tum.sudrf.ru|1540005|1|2-3894/2026|2026-10-08",
@@ -2142,7 +2130,7 @@
     "key": "centralny--tum.sudrf.ru|1540005|1|2-9197/2026|2026-11-09",
     "number": "2-9197/2026",
     "next_check_at": "2026-11-30",
-    "reason": "breaker"
+    "reason": "portal_placeholder"
    },
    {
     "key": "ishimskygor--tum.sudrf.ru|1540005|1|2-742/2026|2026-11-18",
@@ -2328,7 +2316,7 @@
     "key": "centralny--tum.sudrf.ru|1540005|1|2-8789/2026|2026-11-24",
     "number": "2-8789/2026",
     "next_check_at": "2026-11-30",
-    "reason": "breaker"
+    "reason": "checked"
    },
    {
     "key": "isetsky--tum.sudrf.ru|1540005|1|2-394/2026|2026-11-24",
@@ -2401,17 +2389,23 @@
     "number": "2-6518/2026",
     "next_check_at": "2026-12-01",
     "reason": "scheduled"
+   },
+   {
+    "key": "centralny--tum.sudrf.ru|1540005|1|2-9465/2026|2026-11-17",
+    "number": "2-9465/2026",
+    "next_check_at": "2026-12-01",
+    "reason": "scheduled"
    }
   ]
  },
  "writ_watch": {
   "date": "2026-11-30",
   "region": "tyumen",
-  "waiting": 414,
+  "waiting": 415,
   "due": 7,
   "planned": 3,
-  "read": 0,
-  "unread": 3,
+  "read": 2,
+  "unread": 1,
   "published": 0,
   "backfilled": 0,
   "unplanned": 18,
@@ -2459,7 +2453,7 @@
     "key": "centralny--tum.sudrf.ru|1|2-5604/2026|14.07.2026",
     "number": "2-5604/2026",
     "next_check_at": "2026-11-30",
-    "reason": "breaker"
+    "reason": "checked"
    },
    {
     "key": "uvatsky--tum.sudrf.ru|1|2-16/2025 (2-445/2024;)|16.01.2025",
@@ -2572,7 +2566,7 @@
    {
     "key": "centralny--tum.sudrf.ru|1|2-1158/2026 (2-9721/2025;)|10.02.2026",
     "number": "2-1158/2026 (2-9721/2025;)",
-    "next_check_at": "2026-12-23",
+    "next_check_at": "2026-12-30",
     "reason": "scheduled"
    },
    {
@@ -2693,7 +2687,7 @@
     "key": "centralny--tum.sudrf.ru|1|2-1986/2026 (2-11108/2025;)|30.01.2026",
     "number": "2-1986/2026 (2-11108/2025;)",
     "next_check_at": "2026-11-28",
-    "reason": "breaker"
+    "reason": "checked"
    },
    {
     "key": "centralny--tum.sudrf.ru|1|2-2265/2026 (2-11401/2025;)|29.05.2026",
@@ -5010,6 +5004,12 @@
     "number": "2-6929/2026",
     "next_check_at": "2026-12-07",
     "reason": "scheduled"
+   },
+   {
+    "key": "centralny--tum.sudrf.ru|1|2-9465/2026|17.11.2026",
+    "number": "2-9465/2026",
+    "next_check_at": "2026-12-07",
+    "reason": "scheduled"
    }
   ]
  },
@@ -5167,18 +5167,18 @@
  "parsing_backlog": {
   "date": "2026-11-30",
   "region": "tyumen",
-  "cards_unread": 19,
+  "cards_unread": 6,
   "fi_without_card": 32,
   "candidates_pending": 0,
-  "acts_unread": 3,
-  "writs_unread": 3,
+  "acts_unread": 1,
+  "writs_unread": 1,
   "writs_need_review": 18
  },
  "card_refresh": {
   "date": "2026-11-30",
   "region": "tyumen",
   "planned": 6,
-  "read": 0,
+  "read": 4,
   "items": [
    {
     "key": "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=232952841&case_uid=59ae89f4-463e-47c7-a51b-6c04de98c358&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -5186,7 +5186,7 @@
     "reasons": [
      "writ"
     ],
-    "reason": "breaker"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=244516080&case_uid=5ec77b5d-1f20-480d-a80c-d296c0f09461&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -5194,7 +5194,7 @@
     "reasons": [
      "writ"
     ],
-    "reason": "breaker"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://kalininsky--tum.sudrf.ru/modules.php?case_id=229791668&case_uid=87d3993e-6c8d-401e-a27f-41efd0b864d3&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -5210,7 +5210,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "breaker"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=250540575&case_uid=ff706bc5-3ac6-4458-a198-0fc26dc41e36&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -5218,7 +5218,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "breaker"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=250808838&case_uid=3f01f25d-578a-4fb0-948a-670039444b33&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -5226,7 +5226,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "breaker"
+    "reason": "portal_placeholder"
    }
   ],
   "instances": {
@@ -5240,10 +5240,10 @@
    },
    "first_instance": {
     "planned": 6,
-    "read": 0
+    "read": 4
    }
   },
-  "unread": 6
+  "unread": 2
  },
  "technical_card_day": {
   "date": "2026-11-30",
@@ -5260,7 +5260,7 @@
    },
    "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=232952841&case_uid=59ae89f4-463e-47c7-a51b-6c04de98c358&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "breaker"
+    "reason": "checked"
    },
    "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=236119778&case_uid=5c77832d-4c89-4237-ae4a-163775c97a98&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
@@ -5272,7 +5272,7 @@
    },
    "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=244516080&case_uid=5ec77b5d-1f20-480d-a80c-d296c0f09461&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "breaker"
+    "reason": "checked"
    },
    "first_instance|https://kalininsky--tum.sudrf.ru/modules.php?case_id=229791668&case_uid=87d3993e-6c8d-401e-a27f-41efd0b864d3&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
@@ -5292,7 +5292,7 @@
    },
    "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=249677699&case_uid=aabee357-9aef-4fd9-a805-24eeb2d7f655&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "breaker"
+    "reason": "checked"
    },
    "cassation|https://7kas.sudrf.ru/modules.php?case_id=16576183&case_uid=47284e73-fc9a-4f15-865f-b89066441db5&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1": {
     "stage": "cassation",
@@ -5324,7 +5324,7 @@
    },
    "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=250540575&case_uid=ff706bc5-3ac6-4458-a198-0fc26dc41e36&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "breaker"
+    "reason": "checked"
    },
    "cassation|https://7kas.sudrf.ru/modules.php?case_id=17990100&case_uid=19cfc00d-95e3-47c6-9627-867826e12831&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1": {
     "stage": "cassation",
@@ -5332,7 +5332,7 @@
    },
    "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=250808838&case_uid=3f01f25d-578a-4fb0-948a-670039444b33&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "breaker"
+    "reason": "portal_placeholder"
    },
    "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=250808860&case_uid=310d9459-5c5b-44e2-8d7f-1deb4d28f9b0&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
