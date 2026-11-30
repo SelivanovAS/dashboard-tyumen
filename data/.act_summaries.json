@@ -1418,5 +1418,69 @@
       "status": "ready"
     },
     "generated_at": "2026-11-27T03:45:28+00:00"
+  },
+  "9ccd456b5778cf90": {
+    "summary": "Суд отказал в снижении ставки, так как заемщик не зарегистрировал право собственности на дом в 24-месячный пресекательный срок, установленный госпрограммой и договором, что лишило банк права на субсидии. Доводы о несущественности просрочки в один день отклонены: пропуск жесткого срока не позволяет восстановить льготные условия, а повышение ставки предусмотрено договором как отлагательное условие, а не санкция за вину.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 76897,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "first_instance",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "8352c78ca7f7d8aaa4c6191e0904ad21c452eed7045ccfef2ddcd3300b5c9969",
+      "raw_chars": 39016,
+      "prepared_chars": 39016,
+      "source_url": "https://leninsky--tum.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=247245765&case_uid=e0c45921-cdec-46e8-a0da-7427c0d00a36&delo_id=1540005&new=0",
+      "court_domain": "leninsky--tum.sudrf.ru",
+      "received_at": "2026-11-30T01:48:04+00:00",
+      "case_number": "2-7610/2026",
+      "stage": "first_instance",
+      "judicial_uid": "72RS0014-01-2026-009189-26",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "generated_at": "2026-11-30T03:45:25+00:00"
+  },
+  "61cb9462a8ba5975": {
+    "summary": "Суд признал денежные средства на счёте умершей выморочным имуществом, так как в течение года после открытия наследства никто не обращался за его принятием, а нотариальная палата подтвердила отсутствие наследственных дел. Отклонив возражения банка, суд возложил на него обязанность перечислить средства с процентами, поскольку это создаёт законное основание для списания и предотвращает неправомерное использование имущества РФ.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 19750,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "first_instance",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "ad194eabfb7854dd1023384ca2751002c75c6da523c0deac62a5c07ecb9b183b",
+      "raw_chars": 8027,
+      "prepared_chars": 8027,
+      "source_url": "https://centralny--tum.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=246943647&case_uid=0ef86569-f3b4-4fc2-98fc-d70ff3fef433&delo_id=1540005&new=0",
+      "court_domain": "centralny--tum.sudrf.ru",
+      "received_at": "2026-11-30T02:17:19+00:00",
+      "case_number": "2-6943/2026",
+      "stage": "first_instance",
+      "judicial_uid": "72RS0025-01-2026-007391-84",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "generated_at": "2026-11-30T03:45:36+00:00"
   }
 }
