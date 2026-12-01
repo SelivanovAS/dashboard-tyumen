@@ -2497,8 +2497,40 @@
     },
     "source_hash": "37e98fc4cedb65f41aa160850f8a40e2977893f512f95685426f744e13005539",
     "created_at": "2026-12-01T02:04:50+00:00",
-    "runs": 0,
-    "status": "pending",
-    "executor": "github"
+    "runs": 1,
+    "status": "ready",
+    "executor": "local",
+    "retry_after": "2026-12-02T03:45:18+00:00",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "37e98fc4cedb65f41aa160850f8a40e2977893f512f95685426f744e13005539",
+      "raw_chars": 7887,
+      "prepared_chars": 7887,
+      "source_url": "https://oblsud--tum.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=11880426&case_uid=30db0c5a-8cec-440c-8306-f1ba708b9efc&delo_id=5&new=5",
+      "court_domain": "oblsud--tum.sudrf.ru",
+      "received_at": "2026-12-01T01:28:09+00:00",
+      "case_number": "33-6690/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 19414,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "refusal_rechecked": false,
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "fallback": false,
+    "cached": false,
+    "updated_at": "2026-12-01T03:45:18+00:00",
+    "summary": "Суд апелляционной инстанции вернул дело для вынесения дополнительного определения, так как суд первой инстанции не разрешил требования о взыскании расходов на экспертизу (24 000 руб.) и оформление доверенности (2 600 руб.), оставив их без рассмотрения в резолютивной и мотивировочной частях. Отсутствие решения по заявленным и обоснованным требованиям делает невозможным полноценное апелляционное пересмотр определения о судебных расходах."
   }
 }
