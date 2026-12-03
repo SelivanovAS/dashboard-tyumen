@@ -1605,5 +1605,69 @@
       "status": "ready"
     },
     "generated_at": "2026-12-02T03:49:02+00:00"
+  },
+  "de423696d8532311": {
+    "summary": "Суд отказал в удовлетворении иска, так как в материалах дела отсутствуют постановление суда или иной акт о наложении ареста на счет истца: Следственное управление не ходатайствовало об аресте, а судебное постановление касалось лишь разрешения на выемку денежных средств. Уголовное дело приостановлено, выемка не произведена, а истец не доказал законность происхождения средств, поэтому правовых оснований для освобождения имущества от несуществующего ареста нет.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 34306,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "first_instance",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "6127f463703a46ed0e29b6904bca37d50fe19d0569f48c59cd6ebb27fd2a61ae",
+      "raw_chars": 15962,
+      "prepared_chars": 15962,
+      "source_url": "https://leninsky--tum.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=247180131&case_uid=1f4715c8-8f94-4d4a-8161-23c372a3dfe1&delo_id=1540005&new=0",
+      "court_domain": "leninsky--tum.sudrf.ru",
+      "received_at": "2026-12-03T02:58:03+00:00",
+      "case_number": "2-7411/2026",
+      "stage": "first_instance",
+      "judicial_uid": "",
+      "identity_check": "header_unavailable",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-03T03:45:35+00:00"
+  },
+  "f9e3c29bd984dea9": {
+    "summary": "Суд установил, что после смерти гражданина наследственное дело не заводилось, а наследники по закону и завещанию отсутствуют, поэтому денежные средства на счете в Сбербанке признаются выморочным имуществом, переходящим в собственность РФ по ст. 1151 ГК РФ. Банк не оспорил статус имущества, а лишь указал на необходимости судебного акта для списания средств, что суд учл, обязав перечислить деньги в бюджет по вступившему в силу решению.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 22986,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "first_instance",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "996a046d0dc73de678265ae660d22eff992074765ea50b12b28ce85f6437e161",
+      "raw_chars": 9782,
+      "prepared_chars": 9782,
+      "source_url": "https://centralny--tum.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=247748508&case_uid=830ce0c7-1425-4e14-b141-7db1836a334a&delo_id=1540005&new=0",
+      "court_domain": "centralny--tum.sudrf.ru",
+      "received_at": "2026-12-03T03:05:07+00:00",
+      "case_number": "2-7570/2026",
+      "stage": "first_instance",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-03T03:45:40+00:00"
   }
 }
