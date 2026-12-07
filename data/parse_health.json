@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-07T08:10:14+05:00",
+ "updated_at": "2026-12-07T08:39:03+05:00",
  "sources": {
   "cassation:7kas:total": {
    "counts": [
@@ -121,85 +121,106 @@
    "last_run_at": "2026-12-07T07:04:35+05:00"
   },
   "fi:tobolskygor--tum.sudrf.ru": {
-   "counts": [],
+   "counts": [
+    15
+   ],
    "zero_streak": 0,
-   "fail_streak": 2,
+   "fail_streak": 0,
    "alerted_zero": false,
    "label": "Тобольский городской суд",
-   "last_run_at": "2026-12-07T08:10:14+05:00"
+   "last_run_at": "2026-12-07T08:39:03+05:00",
+   "last_count": 15
   }
  },
  "last_run": {
-  "at": "2026-12-07T08:10:14",
+  "at": "2026-12-07T08:39:03",
   "alerts": [],
-  "requests_ok": 136,
-  "requests_failed": 18,
+  "requests_ok": 56,
+  "requests_failed": 0,
   "requests_retried": 0,
-  "cards_breaker_skipped": 0,
-  "cards_breaker_unrequested": 0,
+  "cards_breaker_skipped": 5,
+  "cards_breaker_unrequested": 5,
   "cards_breaker_recovered": 0,
-  "cards_blocked": 0,
-  "cards_read": 131,
-  "cards_planned": 255,
-  "cards_read_today": 244,
+  "cards_blocked": 2,
+  "cards_read": 53,
+  "cards_planned": 119,
+  "cards_read_today": 297,
   "cards_planned_today": 363,
-  "daily_attempts": 2,
+  "daily_attempts": 3,
   "instances": {
    "first_instance": {
-    "read": 114,
-    "planned": 220,
-    "read_today": 207,
+    "read": 42,
+    "planned": 102,
+    "read_today": 249,
     "planned_today": 309
    },
    "appeal": {
-    "read": 17,
-    "planned": 27,
-    "read_today": 29,
+    "read": 7,
+    "planned": 9,
+    "read_today": 36,
     "planned_today": 38
    },
    "cassation": {
-    "read": 0,
+    "read": 4,
     "planned": 8,
-    "read_today": 8,
+    "read_today": 12,
     "planned_today": 16
    }
   },
   "latency": {
-   "n": 136,
-   "p50": 14.4,
-   "p90": 25.3,
-   "max": 30.1
+   "n": 56,
+   "p50": 13.4,
+   "p90": 16.7,
+   "max": 18.8
   },
   "failure_latency": {
-   "http_504": {
-    "n": 18,
-    "p50": 30.0,
-    "p90": 30.1,
-    "max": 30.2
+   "portal_placeholder": {
+    "n": 2,
+    "p50": 11.9,
+    "p90": 15.6,
+    "max": 15.6
    }
   },
   "fail_kinds": {
-   "http_504": 18
+   "portal_placeholder": 2
   },
   "breaker": {
    "mode": "time",
-   "opened_hosts": 0,
-   "open_hosts": 0,
+   "opened_hosts": 1,
+   "open_hosts": 1,
    "recovered_hosts": 0,
-   "deferred_total": 0,
-   "deferred_remaining": 0,
+   "deferred_total": 6,
+   "deferred_remaining": 6,
    "deferred_recovered": 0,
    "probes": 0,
    "probe_successes": 0,
    "probe_failures": 0,
-   "by_kind": {},
-   "hosts": []
+   "by_kind": {
+    "portal_placeholder": 1
+   },
+   "hosts": [
+    {
+     "host": "leninsky--tum.sudrf.ru",
+     "state": "open",
+     "kind": "portal_placeholder",
+     "family": "portal_outage",
+     "reason": "вместо карточки пришла заглушка портала",
+     "preopened": false,
+     "skipped": 5,
+     "probes": 0,
+     "deferred_total": 6,
+     "deferred_remaining": 6,
+     "deferred_recovered": 0,
+     "cooldown_seconds": 180.0,
+     "next_probe_in_seconds": 0.0
+    }
+   ]
   },
-  "courts_unavailable": 0,
-  "courts_with_unrequested": 0,
+  "courts_unavailable": 1,
+  "courts_with_unrequested": 1,
   "courts_outage": 0,
-  "cards_unreachable": 0,
-  "cards_unread_other": 124,
+  "cards_unreachable": 5,
+  "cards_unread_other": 61,
   "run_deadline_seconds": 3300.0,
   "run_deadline_reached": false,
   "fi_captcha": {
@@ -207,73 +228,102 @@
     "region": "tyumen",
     "court": "leninsky--tum.sudrf.ru",
     "delo_id": 1540005,
-    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model": "qwen/qwen3-vl-30b-a3b-instruct",
     "provider": "openrouter",
     "primary_provider": "openrouter",
     "fallback_provider": "openrouter",
     "primary_model": "qwen/qwen3-vl-30b-a3b-instruct",
     "fallback_model": "nvidia/nemotron-3.5-super-vl:free",
-    "fallback_used": true,
-    "model_requests": [
-     {
-      "provider": "openrouter",
-      "model": "qwen/qwen3-vl-30b-a3b-instruct",
-      "status": "answer_received",
-      "tariff_date": null,
-      "reported_usd": 2.295e-05,
-      "cost_source": "provider_usage",
-      "prompt_tokens": 129,
-      "completion_tokens": 6,
-      "estimated_rub": 0.0,
-      "usage_complete": true,
-      "seconds": 0.868
-     },
-     {
-      "provider": "openrouter",
-      "model": "nvidia/nemotron-3.5-super-vl:free",
-      "status": "answer_received",
-      "tariff_date": null,
-      "reported_usd": 0,
-      "cost_source": "provider_usage",
-      "prompt_tokens": 333,
-      "completion_tokens": 6,
-      "estimated_rub": 0.0,
-      "usage_complete": true,
-      "seconds": 1.067
-     }
-    ],
-    "at": "2026-12-07T07:16:06+05:00",
-    "status": "accepted",
+    "fallback_used": false,
+    "model_requests": [],
+    "at": "2026-12-07T08:21:20+05:00",
+    "status": "skipped_today",
     "max_attempts": 3,
-    "attempts": [
-     {
-      "number": 1,
-      "status": "wrong_code",
-      "model": "qwen/qwen3-vl-30b-a3b-instruct",
-      "seconds": 18.445
-     },
-     {
-      "number": 2,
-      "status": "accepted",
-      "model": "nvidia/nemotron-3.5-super-vl:free",
-      "seconds": 28.196
-     }
-    ],
-    "model_calls": 2,
-    "submissions": 2,
-    "accepted": true,
-    "rows": 25,
-    "seconds": 46.662,
-    "prompt_tokens": 462,
-    "completion_tokens": 12,
+    "attempts": [],
+    "model_calls": 0,
+    "submissions": 0,
+    "accepted": false,
+    "rows": null,
+    "seconds": 0.0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
     "estimated_rub": 0.0,
-    "reported_usd": 2.295e-05,
+    "reported_usd": 0.0,
     "usd_cost_complete": true,
     "usage_complete": true,
     "tariff_date": "2026-10-10",
-    "executor": "vps_tunnel",
-    "phase": "complete",
-    "fallback_reason": "wrong_code"
+    "last_search": {
+     "region": "tyumen",
+     "court": "leninsky--tum.sudrf.ru",
+     "delo_id": 1540005,
+     "model": "nvidia/nemotron-3.5-super-vl:free",
+     "provider": "openrouter",
+     "primary_provider": "openrouter",
+     "fallback_provider": "openrouter",
+     "primary_model": "qwen/qwen3-vl-30b-a3b-instruct",
+     "fallback_model": "nvidia/nemotron-3.5-super-vl:free",
+     "fallback_used": true,
+     "model_requests": [
+      {
+       "provider": "openrouter",
+       "model": "qwen/qwen3-vl-30b-a3b-instruct",
+       "status": "answer_received",
+       "tariff_date": null,
+       "reported_usd": 2.295e-05,
+       "cost_source": "provider_usage",
+       "prompt_tokens": 129,
+       "completion_tokens": 6,
+       "estimated_rub": 0.0,
+       "usage_complete": true,
+       "seconds": 0.868
+      },
+      {
+       "provider": "openrouter",
+       "model": "nvidia/nemotron-3.5-super-vl:free",
+       "status": "answer_received",
+       "tariff_date": null,
+       "reported_usd": 0,
+       "cost_source": "provider_usage",
+       "prompt_tokens": 333,
+       "completion_tokens": 6,
+       "estimated_rub": 0.0,
+       "usage_complete": true,
+       "seconds": 1.067
+      }
+     ],
+     "at": "2026-12-07T07:16:06+05:00",
+     "status": "accepted",
+     "max_attempts": 3,
+     "attempts": [
+      {
+       "number": 1,
+       "status": "wrong_code",
+       "model": "qwen/qwen3-vl-30b-a3b-instruct",
+       "seconds": 18.445
+      },
+      {
+       "number": 2,
+       "status": "accepted",
+       "model": "nvidia/nemotron-3.5-super-vl:free",
+       "seconds": 28.196
+      }
+     ],
+     "model_calls": 2,
+     "submissions": 2,
+     "accepted": true,
+     "rows": 25,
+     "seconds": 46.662,
+     "prompt_tokens": 462,
+     "completion_tokens": 12,
+     "estimated_rub": 0.0,
+     "reported_usd": 2.295e-05,
+     "usd_cost_complete": true,
+     "usage_complete": true,
+     "tariff_date": "2026-10-10",
+     "executor": "vps_tunnel",
+     "phase": "complete",
+     "fallback_reason": "wrong_code"
+    }
    },
    "kalininsky--tum.sudrf.ru": {
     "region": "tyumen",
@@ -287,7 +337,7 @@
     "fallback_model": "nvidia/nemotron-3.5-super-vl:free",
     "fallback_used": false,
     "model_requests": [],
-    "at": "2026-12-07T07:16:06+05:00",
+    "at": "2026-12-07T08:21:20+05:00",
     "status": "skipped_today",
     "max_attempts": 3,
     "attempts": [],
@@ -380,13 +430,13 @@
     "region": "tyumen",
     "court": "tobolskygor--tum.sudrf.ru",
     "delo_id": 1540005,
-    "model": "qwen/qwen3-vl-30b-a3b-instruct",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
     "provider": "openrouter",
     "primary_provider": "openrouter",
     "fallback_provider": "openrouter",
     "primary_model": "qwen/qwen3-vl-30b-a3b-instruct",
     "fallback_model": "nvidia/nemotron-3.5-super-vl:free",
-    "fallback_used": false,
+    "fallback_used": true,
     "model_requests": [
      {
       "provider": "openrouter",
@@ -399,35 +449,73 @@
       "completion_tokens": 6,
       "estimated_rub": 0.0,
       "usage_complete": true,
-      "seconds": 0.898
+      "seconds": 0.815
+     },
+     {
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "status": "answer_received",
+      "tariff_date": null,
+      "reported_usd": 0,
+      "cost_source": "provider_usage",
+      "prompt_tokens": 333,
+      "completion_tokens": 6,
+      "estimated_rub": 0.0,
+      "usage_complete": true,
+      "seconds": 1.098
+     },
+     {
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "status": "answer_received",
+      "tariff_date": null,
+      "reported_usd": 0,
+      "cost_source": "provider_usage",
+      "prompt_tokens": 333,
+      "completion_tokens": 6,
+      "estimated_rub": 0.0,
+      "usage_complete": true,
+      "seconds": 1.035
      }
     ],
-    "at": "2026-12-07T07:16:06+05:00",
-    "status": "court_http",
+    "at": "2026-12-07T08:21:20+05:00",
+    "status": "accepted",
     "max_attempts": 3,
     "attempts": [
      {
       "number": 1,
-      "status": "court_http",
+      "status": "wrong_code",
       "model": "qwen/qwen3-vl-30b-a3b-instruct",
-      "http_status": 504,
-      "seconds": 42.741
+      "seconds": 26.382
+     },
+     {
+      "number": 2,
+      "status": "wrong_code",
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "seconds": 27.534
+     },
+     {
+      "number": 3,
+      "status": "accepted",
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "seconds": 31.488
      }
     ],
-    "model_calls": 1,
-    "submissions": 1,
-    "accepted": false,
-    "rows": null,
-    "seconds": 42.749,
-    "prompt_tokens": 129,
-    "completion_tokens": 6,
+    "model_calls": 3,
+    "submissions": 3,
+    "accepted": true,
+    "rows": 25,
+    "seconds": 85.443,
+    "prompt_tokens": 795,
+    "completion_tokens": 18,
     "estimated_rub": 0.0,
     "reported_usd": 2.295e-05,
     "usd_cost_complete": true,
     "usage_complete": true,
     "tariff_date": "2026-10-10",
     "executor": "vps_tunnel",
-    "phase": "complete"
+    "phase": "complete",
+    "fallback_reason": "wrong_code"
    }
   }
  },
@@ -437,8 +525,8 @@
   "waiting": 9,
   "due": 8,
   "planned": 8,
-  "read": 0,
-  "unread": 8,
+  "read": 4,
+  "unread": 4,
   "published": 0,
   "backfilled": 0,
   "unplanned": 2,
@@ -486,7 +574,7 @@
     "key": "7kas.sudrf.ru|2800001|8Г-18497/2026",
     "number": "8Г-18497/2026",
     "next_check_at": "2026-12-07",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "7kas.sudrf.ru|2800001|8Г-17312/2026",
@@ -498,7 +586,7 @@
     "key": "7kas.sudrf.ru|2800001|8Г-19022/2026",
     "number": "8Г-19022/2026",
     "next_check_at": "2026-12-07",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "7kas.sudrf.ru|2800001|8Г-17941/2026",
@@ -510,13 +598,13 @@
     "key": "7kas.sudrf.ru|2800001|8Г-18113/2026",
     "number": "8Г-18113/2026",
     "next_check_at": "2026-12-07",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "7kas.sudrf.ru|2800001|8Г-18883/2026",
     "number": "8Г-18883/2026",
     "next_check_at": "2026-12-07",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "7kas.sudrf.ru|2800001|8Г-5436/2026",
@@ -530,11 +618,11 @@
   "date": "2026-12-07",
   "region": "tyumen",
   "waiting": 71,
-  "due": 7,
-  "planned": 7,
-  "read": 0,
-  "unread": 7,
-  "published": 0,
+  "due": 6,
+  "planned": 6,
+  "read": 4,
+  "unread": 2,
+  "published": 1,
   "backfilled": 0,
   "unplanned": 0,
   "needs_review": 0,
@@ -767,7 +855,7 @@
     "key": "oblsud--tum.sudrf.ru|5|1|33-4114/2026",
     "number": "33-4114/2026",
     "next_check_at": "2026-12-07",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "oblsud--tum.sudrf.ru|5|1|33-4980/2026",
@@ -803,7 +891,7 @@
     "key": "oblsud--tum.sudrf.ru|5|1|33-6603/2026",
     "number": "33-6603/2026",
     "next_check_at": "2026-12-07",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "oblsud--tum.sudrf.ru|5|1|33-5947/2026",
@@ -857,7 +945,7 @@
     "key": "oblsud--tum.sudrf.ru|5|1|33-6715/2026",
     "number": "33-6715/2026",
     "next_check_at": "2026-12-07",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "oblsud--tum.sudrf.ru|5|1|33-6479/2026",
@@ -875,7 +963,7 @@
     "key": "oblsud--tum.sudrf.ru|5|1|33-7087/2026",
     "number": "33-7087/2026",
     "next_check_at": "2026-12-07",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "oblsud--tum.sudrf.ru|5|1|33-6914/2026",
@@ -928,8 +1016,8 @@
    {
     "key": "oblsud--tum.sudrf.ru|5|1|33-7399/2026",
     "number": "33-7399/2026",
-    "next_check_at": "2026-12-07",
-    "reason": "run_deadline"
+    "next_check_at": "2026-12-08",
+    "reason": "scheduled"
    },
    {
     "key": "oblsud--tum.sudrf.ru|5|1|33-7033/2026",
@@ -984,18 +1072,24 @@
     "number": "33-6399/2026",
     "next_check_at": "2026-12-08",
     "reason": "scheduled"
+   },
+   {
+    "key": "oblsud--tum.sudrf.ru|5|1|33-6623/2026",
+    "number": "33-6623/2026",
+    "next_check_at": "2026-12-08",
+    "reason": "scheduled"
    }
   ]
  },
  "fi_act_publication_watch": {
   "date": "2026-12-07",
   "region": "tyumen",
-  "waiting": 183,
-  "due": 58,
-  "planned": 58,
-  "read": 0,
-  "unread": 58,
-  "published": 0,
+  "waiting": 182,
+  "due": 56,
+  "planned": 56,
+  "read": 3,
+  "unread": 53,
+  "published": 1,
   "backfilled": 0,
   "unplanned": 5,
   "needs_review": 5,
@@ -2242,7 +2336,7 @@
     "key": "kalininsky--tum.sudrf.ru|1540005|1|2-5816/2026|2026-11-10",
     "number": "2-5816/2026",
     "next_check_at": "2026-12-07",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "centralny--tum.sudrf.ru|1540005|1|2-9711/2026|2026-11-10",
@@ -2326,7 +2420,7 @@
     "key": "kalininsky--tum.sudrf.ru|1540005|1|2-6364/2026|2026-11-19",
     "number": "2-6364/2026",
     "next_check_at": "2026-12-07",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "leninsky--tum.sudrf.ru|1540005|1|9-10448/2026|2026-11-02",
@@ -2427,8 +2521,8 @@
    {
     "key": "centralny--tum.sudrf.ru|1540005|1|2-8900/2026|2026-11-17",
     "number": "2-8900/2026",
-    "next_check_at": "2026-12-07",
-    "reason": "run_deadline"
+    "next_check_at": "2026-12-08",
+    "reason": "scheduled"
    },
    {
     "key": "centralny--tum.sudrf.ru|1540005|1|2-7774/2026|2026-11-16",
@@ -2457,8 +2551,8 @@
    {
     "key": "kalininsky--tum.sudrf.ru|1540005|1|2-6412/2026|2026-11-25",
     "number": "2-6412/2026",
-    "next_check_at": "2026-12-07",
-    "reason": "run_deadline"
+    "next_check_at": "2026-12-08",
+    "reason": "scheduled"
    },
    {
     "key": "kalininsky--tum.sudrf.ru|1540005|1|2-6955/2026|2026-11-23",
@@ -2470,7 +2564,7 @@
     "key": "kalininsky--tum.sudrf.ru|1540005|1|2-5494/2026|2026-11-25",
     "number": "2-5494/2026",
     "next_check_at": "2026-12-07",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "kalininsky--tum.sudrf.ru|1540005|1|2-6794/2026|2026-11-25",
@@ -2682,10 +2776,10 @@
   "date": "2026-12-07",
   "region": "tyumen",
   "waiting": 425,
-  "due": 8,
-  "planned": 4,
-  "read": 1,
-  "unread": 3,
+  "due": 6,
+  "planned": 2,
+  "read": 2,
+  "unread": 0,
   "published": 0,
   "backfilled": 0,
   "unplanned": 20,
@@ -2793,7 +2887,7 @@
     "key": "centralny--tum.sudrf.ru|1|2-315/2026 (2-4262/2025;)|15.01.2026",
     "number": "2-315/2026 (2-4262/2025;)",
     "next_check_at": "2026-12-06",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "centralny--tum.sudrf.ru|1|2-393/2026 (2-5173/2025;)|20.04.2026",
@@ -2846,7 +2940,7 @@
    {
     "key": "centralny--tum.sudrf.ru|1|2-1158/2026 (2-9721/2025;)|10.02.2026",
     "number": "2-1158/2026 (2-9721/2025;)",
-    "next_check_at": "2026-12-30",
+    "next_check_at": "2027-01-06",
     "reason": "scheduled"
    },
    {
@@ -3176,8 +3270,8 @@
    {
     "key": "centralny--tum.sudrf.ru|1|2-3855/2026|06.07.2026",
     "number": "2-3855/2026",
-    "next_check_at": "2026-12-07",
-    "reason": "run_deadline"
+    "next_check_at": "2026-12-14",
+    "reason": "scheduled"
    },
    {
     "key": "centralny--tum.sudrf.ru|1|2-4216/2026|19.08.2026",
@@ -3590,8 +3684,8 @@
    {
     "key": "centralny--tum.sudrf.ru|1|2-5697/2026|03.09.2026",
     "number": "2-5697/2026",
-    "next_check_at": "2026-12-07",
-    "reason": "checked"
+    "next_check_at": "2026-12-14",
+    "reason": "scheduled"
    },
    {
     "key": "centralny--tum.sudrf.ru|1|2-6015/2026|10.08.2026",
@@ -4328,7 +4422,7 @@
    {
     "key": "ishimsky--tum.sudrf.ru|1|2-203/2026|21.04.2026",
     "number": "2-203/2026",
-    "next_check_at": "2026-12-11",
+    "next_check_at": "2026-12-14",
     "reason": "decision_cancelled"
    },
    {
@@ -4532,13 +4626,13 @@
    {
     "key": "isetsky--tum.sudrf.ru|1|2-253/2026|01.06.2026",
     "number": "2-253/2026",
-    "next_check_at": "2026-12-11",
+    "next_check_at": "2026-12-14",
     "reason": "decision_cancelled"
    },
    {
     "key": "isetsky--tum.sudrf.ru|1|2-250/2026|01.06.2026",
     "number": "2-250/2026",
-    "next_check_at": "2026-12-11",
+    "next_check_at": "2026-12-14",
     "reason": "decision_cancelled"
    },
    {
@@ -4556,7 +4650,7 @@
    {
     "key": "centralny--tum.sudrf.ru|1|2-10065/2025|24.11.2025",
     "number": "2-10065/2025",
-    "next_check_at": "2026-12-30",
+    "next_check_at": "2027-01-06",
     "reason": "scheduled"
    },
    {
@@ -4574,14 +4668,14 @@
    {
     "key": "centralny--tum.sudrf.ru|1|2-1912/2026 (2-11032/2025;)|03.02.2026",
     "number": "2-1912/2026 (2-11032/2025;)",
-    "next_check_at": "2026-12-30",
+    "next_check_at": "2027-01-06",
     "reason": "scheduled"
    },
    {
     "key": "centralny--tum.sudrf.ru|1|2-2761/2026|18.02.2026",
     "number": "2-2761/2026",
     "next_check_at": "2026-12-05",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "leninsky--tum.sudrf.ru|1|2-1855/2026 (2-12231/2025;)|18.02.2026",
@@ -5370,7 +5464,7 @@
   "region": "tyumen",
   "pending": 1,
   "due": 1,
-  "accepted": 12,
+  "accepted": 13,
   "rejected": 1,
   "needs_review": 0,
   "missing_link": 0,
@@ -5615,27 +5709,44 @@
     "attempt_day": "2026-12-07",
     "last_attempt_at": "2026-12-07T07:23:47+05:00",
     "next_attempt_at": "2026-12-07T07:53:47+05:00"
+   },
+   {
+    "key": "[\"tyumen\",\"bank\",\"tobolskygor--tum.sudrf.ru\",1540005,1,\"М-2833/2026\",\"360dd218-f483-48ff-b5a8-f0418a1c366b\"]",
+    "kind": "bank",
+    "court": "tobolskygor--tum.sudrf.ru",
+    "delo_id": 1540005,
+    "srv_num": 1,
+    "source_srv_num": 1,
+    "number": "М-2833/2026",
+    "status": "accepted",
+    "reason": "admitted",
+    "blocked_by": "",
+    "missing_link": false,
+    "attempt_count": 1,
+    "attempt_day": "2026-12-07",
+    "last_attempt_at": "2026-12-07T08:23:44+05:00",
+    "next_attempt_at": "2026-12-07T08:53:44+05:00"
    }
   ]
  },
  "parsing_backlog": {
   "date": "2026-12-07",
   "region": "tyumen",
-  "cards_unread": 124,
+  "cards_unread": 66,
   "fi_without_card": 30,
   "candidates_pending": 1,
-  "acts_unread": 73,
-  "writs_unread": 3,
+  "acts_unread": 59,
+  "writs_unread": 0,
   "writs_need_review": 20
  },
  "card_refresh": {
   "date": "2026-12-07",
   "region": "tyumen",
-  "planned": 77,
-  "read": 1,
+  "planned": 72,
+  "read": 13,
   "items": [
    {
-    "key": "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=244691933&case_uid=36c70cfe-ac94-4996-be84-31b4d6721856&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
+    "key": "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=219630858&case_uid=f5197371-930d-43c8-8e89-60f6071bf589&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
     "stage": "first_instance",
     "reasons": [
      "writ"
@@ -5643,28 +5754,12 @@
     "reason": "checked"
    },
    {
-    "key": "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=219630858&case_uid=f5197371-930d-43c8-8e89-60f6071bf589&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
-    "stage": "first_instance",
-    "reasons": [
-     "writ"
-    ],
-    "reason": "run_deadline"
-   },
-   {
     "key": "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=234966280&case_uid=db556e1c-562d-4d61-a06d-6428a299a7dd&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
     "stage": "first_instance",
     "reasons": [
      "writ"
     ],
-    "reason": "run_deadline"
-   },
-   {
-    "key": "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=238087768&case_uid=7916bd02-441e-4574-9fe1-8285736b865e&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
-    "stage": "first_instance",
-    "reasons": [
-     "writ"
-    ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "cassation|https://7kas.sudrf.ru/modules.php?case_id=17984591&case_uid=912ef04e-c4bb-41c0-b75f-f13eccf597e5&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
@@ -5672,7 +5767,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "appeal|https://oblsud--tum.sudrf.ru/modules.php?case_id=11859066&case_uid=1602e67f-d4a1-49f8-ace5-f2f6c51a89df&delo_id=5&name=sud_delo&name_op=case&new=5&srv_num=1",
@@ -5680,7 +5775,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://kalininsky--tum.sudrf.ru/modules.php?case_id=247158432&case_uid=841bab17-3359-44e1-8689-c8129e7ccbde&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -5688,7 +5783,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "cassation|https://7kas.sudrf.ru/modules.php?case_id=17990100&case_uid=19cfc00d-95e3-47c6-9627-867826e12831&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
@@ -5696,7 +5791,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "appeal|https://oblsud--tum.sudrf.ru/modules.php?case_id=11880655&case_uid=f281c753-2e59-4e90-93cb-cf17ef705523&delo_id=5&name=sud_delo&name_op=case&new=5&srv_num=1",
@@ -5704,7 +5799,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://kalininsky--tum.sudrf.ru/modules.php?case_id=248327550&case_uid=3eb76910-d1e7-48c3-bd82-9d60877e44ab&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -5712,7 +5807,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "cassation|https://7kas.sudrf.ru/modules.php?case_id=18613611&case_uid=a892abe5-022e-4fc3-ab8f-fb87c4f6820a&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
@@ -5720,7 +5815,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "appeal|https://oblsud--tum.sudrf.ru/modules.php?case_id=11957675&case_uid=e4b86ac2-5d25-4829-b398-ab6ac97840c0&delo_id=5&name=sud_delo&name_op=case&new=5&srv_num=1",
@@ -5728,7 +5823,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://kalininsky--tum.sudrf.ru/modules.php?case_id=249547274&case_uid=e47c5283-e07a-4158-9935-4371454ea7d4&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -5736,7 +5831,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "cassation|https://7kas.sudrf.ru/modules.php?case_id=18632627&case_uid=e90ef88e-fb03-4eb8-bca9-8e9e7f81124d&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
@@ -5744,31 +5839,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
-   },
-   {
-    "key": "appeal|https://oblsud--tum.sudrf.ru/modules.php?case_id=12039867&case_uid=5d6021bc-06b0-4417-abf4-2e7a7b4e3bb8&delo_id=5&name=sud_delo&name_op=case&new=5&srv_num=1",
-    "stage": "appeal",
-    "reasons": [
-     "text_waiting"
-    ],
-    "reason": "run_deadline"
-   },
-   {
-    "key": "first_instance|https://kalininsky--tum.sudrf.ru/modules.php?case_id=249694578&case_uid=33367115-ae46-4304-ada1-a09249530072&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
-    "stage": "first_instance",
-    "reasons": [
-     "text_waiting"
-    ],
-    "reason": "run_deadline"
-   },
-   {
-    "key": "cassation|https://oblsud--tum.sudrf.ru/modules.php?case_id=13192547&case_uid=b4117f1b-26fe-42d3-837e-4545cd9e4865&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
-    "stage": "cassation",
-    "reasons": [
-     "text_waiting"
-    ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "appeal|https://oblsud--tum.sudrf.ru/modules.php?case_id=11348997&case_uid=c7cdcd1f-f7c5-4c0e-9070-1ad1ef5bfd1a&delo_id=5&name=sud_delo&name_op=case&new=5&srv_num=1",
@@ -5776,7 +5847,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    {
     "key": "first_instance|https://kalininsky--tum.sudrf.ru/modules.php?case_id=250071889&case_uid=ea5c4597-b01e-435f-a859-49a1595dcee2&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -5787,7 +5858,7 @@
     "reason": "run_deadline"
    },
    {
-    "key": "cassation|https://7kas.sudrf.ru/modules.php?case_id=16576183&case_uid=47284e73-fc9a-4f15-865f-b89066441db5&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
+    "key": "cassation|https://oblsud--tum.sudrf.ru/modules.php?case_id=13192547&case_uid=b4117f1b-26fe-42d3-837e-4545cd9e4865&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
     "stage": "cassation",
     "reasons": [
      "text_waiting"
@@ -5811,7 +5882,7 @@
     "reason": "run_deadline"
    },
    {
-    "key": "cassation|https://7kas.sudrf.ru/modules.php?case_id=16657722&case_uid=c09a8626-25c9-4b54-807d-6ff7f2803017&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
+    "key": "cassation|https://7kas.sudrf.ru/modules.php?case_id=16576183&case_uid=47284e73-fc9a-4f15-865f-b89066441db5&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
     "stage": "cassation",
     "reasons": [
      "text_waiting"
@@ -5835,7 +5906,7 @@
     "reason": "run_deadline"
    },
    {
-    "key": "cassation|https://7kas.sudrf.ru/modules.php?case_id=16666954&case_uid=792b9ddb-78c9-4630-93cc-1fa6e80c16af&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
+    "key": "cassation|https://7kas.sudrf.ru/modules.php?case_id=16657722&case_uid=c09a8626-25c9-4b54-807d-6ff7f2803017&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
     "stage": "cassation",
     "reasons": [
      "text_waiting"
@@ -5845,6 +5916,14 @@
    {
     "key": "first_instance|https://kalininsky--tum.sudrf.ru/modules.php?case_id=251634949&case_uid=d97b1d6b-b6ba-42ef-8c5b-f64fab9d5b64&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
     "stage": "first_instance",
+    "reasons": [
+     "text_waiting"
+    ],
+    "reason": "run_deadline"
+   },
+   {
+    "key": "cassation|https://7kas.sudrf.ru/modules.php?case_id=16666954&case_uid=792b9ddb-78c9-4630-93cc-1fa6e80c16af&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
+    "stage": "cassation",
     "reasons": [
      "text_waiting"
     ],
@@ -6115,14 +6194,6 @@
     "reason": "run_deadline"
    },
    {
-    "key": "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=250062309&case_uid=263cfffd-b890-424a-b76f-b7060056ccf4&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
-    "stage": "first_instance",
-    "reasons": [
-     "text_waiting"
-    ],
-    "reason": "run_deadline"
-   },
-   {
     "key": "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=250808838&case_uid=3f01f25d-578a-4fb0-948a-670039444b33&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
     "stage": "first_instance",
     "reasons": [
@@ -6254,18 +6325,18 @@
   "instances": {
    "cassation": {
     "planned": 8,
-    "read": 0
+    "read": 4
    },
    "appeal": {
-    "planned": 7,
-    "read": 0
+    "planned": 6,
+    "read": 4
    },
    "first_instance": {
-    "planned": 62,
-    "read": 1
+    "planned": 58,
+    "read": 5
    }
   },
-  "unread": 76
+  "unread": 59
  },
  "technical_card_day": {
   "date": "2026-12-07",
@@ -6302,43 +6373,43 @@
    },
    "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=219630858&case_uid=f5197371-930d-43c8-8e89-60f6071bf589&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=234966280&case_uid=db556e1c-562d-4d61-a06d-6428a299a7dd&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=238087768&case_uid=7916bd02-441e-4574-9fe1-8285736b865e&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "cassation|https://7kas.sudrf.ru/modules.php?case_id=17984591&case_uid=912ef04e-c4bb-41c0-b75f-f13eccf597e5&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1": {
     "stage": "cassation",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "appeal|https://oblsud--tum.sudrf.ru/modules.php?case_id=11859066&case_uid=1602e67f-d4a1-49f8-ace5-f2f6c51a89df&delo_id=5&name=sud_delo&name_op=case&new=5&srv_num=1": {
     "stage": "appeal",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://kalininsky--tum.sudrf.ru/modules.php?case_id=247158432&case_uid=841bab17-3359-44e1-8689-c8129e7ccbde&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "cassation|https://7kas.sudrf.ru/modules.php?case_id=17990100&case_uid=19cfc00d-95e3-47c6-9627-867826e12831&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1": {
     "stage": "cassation",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "appeal|https://oblsud--tum.sudrf.ru/modules.php?case_id=11880655&case_uid=f281c753-2e59-4e90-93cb-cf17ef705523&delo_id=5&name=sud_delo&name_op=case&new=5&srv_num=1": {
     "stage": "appeal",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://kalininsky--tum.sudrf.ru/modules.php?case_id=248327550&case_uid=3eb76910-d1e7-48c3-bd82-9d60877e44ab&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "cassation|https://7kas.sudrf.ru/modules.php?case_id=18613611&case_uid=a892abe5-022e-4fc3-ab8f-fb87c4f6820a&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1": {
     "stage": "cassation",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "appeal|https://oblsud--tum.sudrf.ru/modules.php?case_id=11924546&case_uid=c3c8bdc4-ce2c-4000-b054-aa885a97ed37&delo_id=5&name=sud_delo&name_op=case&new=5&srv_num=1": {
     "stage": "appeal",
@@ -6346,11 +6417,11 @@
    },
    "first_instance|https://kalininsky--tum.sudrf.ru/modules.php?case_id=249547274&case_uid=e47c5283-e07a-4158-9935-4371454ea7d4&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "cassation|https://7kas.sudrf.ru/modules.php?case_id=18632627&case_uid=e90ef88e-fb03-4eb8-bca9-8e9e7f81124d&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1": {
     "stage": "cassation",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "appeal|https://oblsud--tum.sudrf.ru/modules.php?case_id=11940068&case_uid=21050f52-1161-40cf-b4a8-deedd8888b3a&delo_id=5&name=sud_delo&name_op=case&new=5&srv_num=1": {
     "stage": "appeal",
@@ -6358,7 +6429,7 @@
    },
    "first_instance|https://kalininsky--tum.sudrf.ru/modules.php?case_id=249694578&case_uid=33367115-ae46-4304-ada1-a09249530072&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "cassation|https://oblsud--tum.sudrf.ru/modules.php?case_id=13192547&case_uid=b4117f1b-26fe-42d3-837e-4545cd9e4865&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1": {
     "stage": "cassation",
@@ -6378,7 +6449,7 @@
    },
    "appeal|https://oblsud--tum.sudrf.ru/modules.php?case_id=11957675&case_uid=e4b86ac2-5d25-4829-b398-ab6ac97840c0&delo_id=5&name=sud_delo&name_op=case&new=5&srv_num=1": {
     "stage": "appeal",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://kalininsky--tum.sudrf.ru/modules.php?case_id=251131081&case_uid=f87b89c1-572e-4cd4-ab2b-5322be3d49dc&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
@@ -6426,7 +6497,7 @@
    },
    "appeal|https://oblsud--tum.sudrf.ru/modules.php?case_id=12039867&case_uid=5d6021bc-06b0-4417-abf4-2e7a7b4e3bb8&delo_id=5&name=sud_delo&name_op=case&new=5&srv_num=1": {
     "stage": "appeal",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://kalininsky--tum.sudrf.ru/modules.php?case_id=253328423&case_uid=018bbe56-bd24-4f06-8f57-ef1f2a508038&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
@@ -6442,7 +6513,7 @@
    },
    "appeal|https://oblsud--tum.sudrf.ru/modules.php?case_id=11348997&case_uid=c7cdcd1f-f7c5-4c0e-9070-1ad1ef5bfd1a&delo_id=5&name=sud_delo&name_op=case&new=5&srv_num=1": {
     "stage": "appeal",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://leninsky--tum.sudrf.ru/modules.php?case_id=243297059&case_uid=0209e0f5-815e-4119-b969-083cefe89dfd&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
@@ -6578,7 +6649,7 @@
    },
    "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=250062309&case_uid=263cfffd-b890-424a-b76f-b7060056ccf4&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "run_deadline"
+    "reason": "checked"
    },
    "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=250808838&case_uid=3f01f25d-578a-4fb0-948a-670039444b33&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
@@ -7022,13 +7093,13 @@
    "region": "tyumen",
    "court": "tobolskygor--tum.sudrf.ru",
    "delo_id": 1540005,
-   "model": "qwen/qwen3-vl-30b-a3b-instruct",
+   "model": "nvidia/nemotron-3.5-super-vl:free",
    "provider": "openrouter",
    "primary_provider": "openrouter",
    "fallback_provider": "openrouter",
    "primary_model": "qwen/qwen3-vl-30b-a3b-instruct",
    "fallback_model": "nvidia/nemotron-3.5-super-vl:free",
-   "fallback_used": false,
+   "fallback_used": true,
    "model_requests": [
     {
      "provider": "openrouter",
@@ -7055,10 +7126,49 @@
      "estimated_rub": 0.0,
      "usage_complete": true,
      "seconds": 0.898
+    },
+    {
+     "provider": "openrouter",
+     "model": "qwen/qwen3-vl-30b-a3b-instruct",
+     "status": "answer_received",
+     "tariff_date": null,
+     "reported_usd": 2.295e-05,
+     "cost_source": "provider_usage",
+     "prompt_tokens": 129,
+     "completion_tokens": 6,
+     "estimated_rub": 0.0,
+     "usage_complete": true,
+     "seconds": 0.815
+    },
+    {
+     "provider": "openrouter",
+     "model": "nvidia/nemotron-3.5-super-vl:free",
+     "status": "answer_received",
+     "tariff_date": null,
+     "reported_usd": 0,
+     "cost_source": "provider_usage",
+     "prompt_tokens": 333,
+     "completion_tokens": 6,
+     "estimated_rub": 0.0,
+     "usage_complete": true,
+     "seconds": 1.098
+    },
+    {
+     "provider": "openrouter",
+     "model": "nvidia/nemotron-3.5-super-vl:free",
+     "status": "answer_received",
+     "tariff_date": null,
+     "reported_usd": 0,
+     "cost_source": "provider_usage",
+     "prompt_tokens": 333,
+     "completion_tokens": 6,
+     "estimated_rub": 0.0,
+     "usage_complete": true,
+     "seconds": 1.035
     }
    ],
-   "at": "2026-12-07T07:16:06+05:00",
-   "status": "court_http",
+   "at": "2026-12-07T08:21:20+05:00",
+   "status": "accepted",
    "max_attempts": 3,
    "attempts": [
     {
@@ -7074,22 +7184,41 @@
      "model": "qwen/qwen3-vl-30b-a3b-instruct",
      "http_status": 504,
      "seconds": 42.741
+    },
+    {
+     "number": 1,
+     "status": "wrong_code",
+     "model": "qwen/qwen3-vl-30b-a3b-instruct",
+     "seconds": 26.382
+    },
+    {
+     "number": 2,
+     "status": "wrong_code",
+     "model": "nvidia/nemotron-3.5-super-vl:free",
+     "seconds": 27.534
+    },
+    {
+     "number": 3,
+     "status": "accepted",
+     "model": "nvidia/nemotron-3.5-super-vl:free",
+     "seconds": 31.488
     }
    ],
-   "model_calls": 2,
-   "submissions": 2,
-   "accepted": false,
-   "rows": null,
-   "seconds": 90.251,
-   "prompt_tokens": 258,
-   "completion_tokens": 12,
+   "model_calls": 5,
+   "submissions": 5,
+   "accepted": true,
+   "rows": 25,
+   "seconds": 175.69400000000002,
+   "prompt_tokens": 1053,
+   "completion_tokens": 30,
    "estimated_rub": 0,
-   "reported_usd": 4.59e-05,
+   "reported_usd": 6.884999999999999e-05,
    "usd_cost_complete": true,
    "usage_complete": true,
    "tariff_date": "2026-10-10",
    "executor": "vps_tunnel",
    "phase": "complete",
+   "fallback_reason": "wrong_code",
    "scope": "day",
    "searches": [
     {
@@ -7197,6 +7326,97 @@
      "tariff_date": "2026-10-10",
      "executor": "vps_tunnel",
      "phase": "complete"
+    },
+    {
+     "region": "tyumen",
+     "court": "tobolskygor--tum.sudrf.ru",
+     "delo_id": 1540005,
+     "model": "nvidia/nemotron-3.5-super-vl:free",
+     "provider": "openrouter",
+     "primary_provider": "openrouter",
+     "fallback_provider": "openrouter",
+     "primary_model": "qwen/qwen3-vl-30b-a3b-instruct",
+     "fallback_model": "nvidia/nemotron-3.5-super-vl:free",
+     "fallback_used": true,
+     "model_requests": [
+      {
+       "provider": "openrouter",
+       "model": "qwen/qwen3-vl-30b-a3b-instruct",
+       "status": "answer_received",
+       "tariff_date": null,
+       "reported_usd": 2.295e-05,
+       "cost_source": "provider_usage",
+       "prompt_tokens": 129,
+       "completion_tokens": 6,
+       "estimated_rub": 0.0,
+       "usage_complete": true,
+       "seconds": 0.815
+      },
+      {
+       "provider": "openrouter",
+       "model": "nvidia/nemotron-3.5-super-vl:free",
+       "status": "answer_received",
+       "tariff_date": null,
+       "reported_usd": 0,
+       "cost_source": "provider_usage",
+       "prompt_tokens": 333,
+       "completion_tokens": 6,
+       "estimated_rub": 0.0,
+       "usage_complete": true,
+       "seconds": 1.098
+      },
+      {
+       "provider": "openrouter",
+       "model": "nvidia/nemotron-3.5-super-vl:free",
+       "status": "answer_received",
+       "tariff_date": null,
+       "reported_usd": 0,
+       "cost_source": "provider_usage",
+       "prompt_tokens": 333,
+       "completion_tokens": 6,
+       "estimated_rub": 0.0,
+       "usage_complete": true,
+       "seconds": 1.035
+      }
+     ],
+     "at": "2026-12-07T08:21:20+05:00",
+     "status": "accepted",
+     "max_attempts": 3,
+     "attempts": [
+      {
+       "number": 1,
+       "status": "wrong_code",
+       "model": "qwen/qwen3-vl-30b-a3b-instruct",
+       "seconds": 26.382
+      },
+      {
+       "number": 2,
+       "status": "wrong_code",
+       "model": "nvidia/nemotron-3.5-super-vl:free",
+       "seconds": 27.534
+      },
+      {
+       "number": 3,
+       "status": "accepted",
+       "model": "nvidia/nemotron-3.5-super-vl:free",
+       "seconds": 31.488
+      }
+     ],
+     "model_calls": 3,
+     "submissions": 3,
+     "accepted": true,
+     "rows": 25,
+     "seconds": 85.443,
+     "prompt_tokens": 795,
+     "completion_tokens": 18,
+     "estimated_rub": 0.0,
+     "reported_usd": 2.295e-05,
+     "usd_cost_complete": true,
+     "usage_complete": true,
+     "tariff_date": "2026-10-10",
+     "executor": "vps_tunnel",
+     "phase": "complete",
+     "fallback_reason": "wrong_code"
     }
    ]
   }
@@ -7350,13 +7570,13 @@
    "region": "tyumen",
    "court": "tobolskygor--tum.sudrf.ru",
    "delo_id": 1540005,
-   "model": "qwen/qwen3-vl-30b-a3b-instruct",
+   "model": "nvidia/nemotron-3.5-super-vl:free",
    "provider": "openrouter",
    "primary_provider": "openrouter",
    "fallback_provider": "openrouter",
    "primary_model": "qwen/qwen3-vl-30b-a3b-instruct",
    "fallback_model": "nvidia/nemotron-3.5-super-vl:free",
-   "fallback_used": false,
+   "fallback_used": true,
    "model_requests": [
     {
      "provider": "openrouter",
@@ -7369,35 +7589,73 @@
      "completion_tokens": 6,
      "estimated_rub": 0.0,
      "usage_complete": true,
-     "seconds": 0.898
+     "seconds": 0.815
+    },
+    {
+     "provider": "openrouter",
+     "model": "nvidia/nemotron-3.5-super-vl:free",
+     "status": "answer_received",
+     "tariff_date": null,
+     "reported_usd": 0,
+     "cost_source": "provider_usage",
+     "prompt_tokens": 333,
+     "completion_tokens": 6,
+     "estimated_rub": 0.0,
+     "usage_complete": true,
+     "seconds": 1.098
+    },
+    {
+     "provider": "openrouter",
+     "model": "nvidia/nemotron-3.5-super-vl:free",
+     "status": "answer_received",
+     "tariff_date": null,
+     "reported_usd": 0,
+     "cost_source": "provider_usage",
+     "prompt_tokens": 333,
+     "completion_tokens": 6,
+     "estimated_rub": 0.0,
+     "usage_complete": true,
+     "seconds": 1.035
     }
    ],
-   "at": "2026-12-07T07:16:06+05:00",
-   "status": "court_http",
+   "at": "2026-12-07T08:21:20+05:00",
+   "status": "accepted",
    "max_attempts": 3,
    "attempts": [
     {
      "number": 1,
-     "status": "court_http",
+     "status": "wrong_code",
      "model": "qwen/qwen3-vl-30b-a3b-instruct",
-     "http_status": 504,
-     "seconds": 42.741
+     "seconds": 26.382
+    },
+    {
+     "number": 2,
+     "status": "wrong_code",
+     "model": "nvidia/nemotron-3.5-super-vl:free",
+     "seconds": 27.534
+    },
+    {
+     "number": 3,
+     "status": "accepted",
+     "model": "nvidia/nemotron-3.5-super-vl:free",
+     "seconds": 31.488
     }
    ],
-   "model_calls": 1,
-   "submissions": 1,
-   "accepted": false,
-   "rows": null,
-   "seconds": 42.749,
-   "prompt_tokens": 129,
-   "completion_tokens": 6,
+   "model_calls": 3,
+   "submissions": 3,
+   "accepted": true,
+   "rows": 25,
+   "seconds": 85.443,
+   "prompt_tokens": 795,
+   "completion_tokens": 18,
    "estimated_rub": 0.0,
    "reported_usd": 2.295e-05,
    "usd_cost_complete": true,
    "usage_complete": true,
    "tariff_date": "2026-10-10",
    "executor": "vps_tunnel",
-   "phase": "complete"
+   "phase": "complete",
+   "fallback_reason": "wrong_code"
   }
  }
 }
