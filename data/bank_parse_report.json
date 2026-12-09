@@ -4,8 +4,8 @@
   "smart_skip": true,
   "totals": {
     "total": 610,
-    "parsed": 3,
-    "skip": 607,
+    "parsed": 0,
+    "skip": 610,
     "failed": 0,
     "no_card": 0,
     "not_in_queue": 0,
@@ -1813,9 +1813,9 @@
       "last_checked_at": "2026-12-07"
     },
     {
-      "outcome": "parsed",
-      "reason": "",
-      "reason_ru": "",
+      "outcome": "skip",
+      "reason": "checked_today",
+      "reason_ru": "карточка уже прочитана сегодня (дочитка слотов)",
       "detail": "",
       "degraded": false,
       "force_parsed": false,
@@ -2011,9 +2011,9 @@
       "last_checked_at": "2026-12-08"
     },
     {
-      "outcome": "parsed",
-      "reason": "",
-      "reason_ru": "",
+      "outcome": "skip",
+      "reason": "checked_today",
+      "reason_ru": "карточка уже прочитана сегодня (дочитка слотов)",
       "detail": "",
       "degraded": false,
       "force_parsed": false,
@@ -2101,18 +2101,14 @@
       "last_checked_at": "2026-12-09"
     },
     {
-      "outcome": "parsed",
-      "reason": "",
-      "reason_ru": "",
+      "outcome": "skip",
+      "reason": "checked_today",
+      "reason_ru": "карточка уже прочитана сегодня (дочитка слотов)",
       "detail": "",
       "degraded": false,
       "force_parsed": false,
-      "events": [
-        "fi_resolved",
-        "fi_status_change",
-        "fi_final_event"
-      ],
-      "changed": true,
+      "events": [],
+      "changed": false,
       "left_track": false,
       "archived": false,
       "key": "ishimskygor--tum.sudrf.ru|2-1352/2026",
@@ -10997,5 +10993,5 @@
       "last_checked_at": "2026-12-08"
     }
   ],
-  "updated_at": "2026-12-09T07:51:53+05:00"
+  "updated_at": "2026-12-09T08:37:45+05:00"
 }
