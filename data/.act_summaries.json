@@ -1957,5 +1957,69 @@
       "status": "ready"
     },
     "generated_at": "2026-12-11T03:45:37+00:00"
+  },
+  "4bf9ab9ac3fcebe2": {
+    "summary": "Суд отказал в иске, установив, что все спорные переводы совершал истец лично, добровольно и с корректным подтверждением кодов доступа, а признаки операций без согласия клиента по действовавшим правилам ЦБ РФ не выявлялись. Блокировка ряда операций была снята по собственным заявлениям истца, что подтверждает отсутствие сомнений в их правомерности на момент исполнения.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 29791,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "first_instance",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "c68f2330ffca7b3f15eef2dc9752af281e37367f960f0a1c308d5b88e491b468",
+      "raw_chars": 13641,
+      "prepared_chars": 13641,
+      "source_url": "https://leninsky--tum.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=242308604&case_uid=942f42c3-f1b1-4f7d-9476-2c0bb06ecac1&delo_id=1540005&new=0",
+      "court_domain": "leninsky--tum.sudrf.ru",
+      "received_at": "2026-12-14T01:44:44+00:00",
+      "case_number": "2-4318/2026",
+      "stage": "first_instance",
+      "judicial_uid": "72RS0014-01-2026-003318-82",
+      "identity_check": "matched_uid",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-14T03:45:18+00:00"
+  },
+  "c06a1a92cb49ef49": {
+    "summary": "Судебная коллегия подтвердила взыскание неосновательного обогащения, так как ответчик получила 163 000 рублей от истца по указанию неустановленного лица, введшего последнюю в заблуждение, при отсутствии между сторонами договорных отношений. Доводы о заключении сделки купли-продажи криптовалюты отклонены: скриншоты не подтверждают согласие истца на перевод, а ответчик не доказала легальность получения средств от идентифицированного контрагента.",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "attempts": [
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "status": "ready",
+        "context_limit": 1000000,
+        "input_token_upper_bound": 30045,
+        "output_reserve": 1024,
+        "token_estimate": "utf8_bytes_upper_bound"
+      }
+    ],
+    "fallback": false,
+    "stage": "appeal",
+    "preparation": {
+      "version": "full-act-v1",
+      "source_hash": "2a3f91b403f2d981b553f5d98b8a7a84398476a85513eed2e5dba0377672f46e",
+      "raw_chars": 13869,
+      "prepared_chars": 13869,
+      "source_url": "https://oblsud--tum.sudrf.ru/modules.php?name=sud_delo&srv_num=1&name_op=case&case_id=11609820&case_uid=1917abf1-c44c-4ae9-b93a-8c0e69bf47a0&delo_id=5&new=5",
+      "court_domain": "",
+      "received_at": "2026-12-14T02:58:29+00:00",
+      "case_number": "33-5395/2026",
+      "stage": "appeal",
+      "judicial_uid": "",
+      "identity_check": "matched_header",
+      "status": "ready"
+    },
+    "generated_at": "2026-12-14T03:45:34+00:00"
   }
 }
