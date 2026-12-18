@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T12:11:50+05:00",
+ "updated_at": "2026-12-18T16:10:45+05:00",
  "sources": {
   "cassation:7kas:total": {
    "counts": [
@@ -159,10 +159,10 @@
   }
  },
  "last_run": {
-  "at": "2026-12-18T12:11:50",
+  "at": "2026-12-18T16:10:45",
   "alerts": [],
   "requests_ok": 0,
-  "requests_failed": 2,
+  "requests_failed": 0,
   "requests_retried": 0,
   "cards_breaker_skipped": 0,
   "cards_breaker_unrequested": 0,
@@ -172,7 +172,7 @@
   "cards_planned": 2,
   "cards_read_today": 318,
   "cards_planned_today": 320,
-  "daily_attempts": 4,
+  "daily_attempts": 5,
   "instances": {
    "first_instance": {
     "read": 0,
@@ -194,17 +194,8 @@
    }
   },
   "latency": {},
-  "failure_latency": {
-   "http_504": {
-    "n": 2,
-    "p50": 30.2,
-    "p90": 30.6,
-    "max": 30.6
-   }
-  },
-  "fail_kinds": {
-   "http_504": 2
-  },
+  "failure_latency": {},
+  "fail_kinds": {},
   "breaker": {
    "mode": "time",
    "opened_hosts": 0,
@@ -239,7 +230,7 @@
     "fallback_model": "nvidia/nemotron-3.5-super-vl:free",
     "fallback_used": false,
     "model_requests": [],
-    "at": "2026-12-18T12:10:11+05:00",
+    "at": "2026-12-18T16:10:10+05:00",
     "status": "skipped_retry_only",
     "max_attempts": 3,
     "attempts": [],
@@ -324,7 +315,7 @@
     "fallback_model": "nvidia/nemotron-3.5-super-vl:free",
     "fallback_used": false,
     "model_requests": [],
-    "at": "2026-12-18T12:10:11+05:00",
+    "at": "2026-12-18T16:10:10+05:00",
     "status": "skipped_retry_only",
     "max_attempts": 3,
     "attempts": [],
@@ -409,7 +400,7 @@
     "fallback_model": "nvidia/nemotron-3.5-super-vl:free",
     "fallback_used": false,
     "model_requests": [],
-    "at": "2026-12-18T12:10:11+05:00",
+    "at": "2026-12-18T16:10:10+05:00",
     "status": "skipped_retry_only",
     "max_attempts": 3,
     "attempts": [],
@@ -726,7 +717,7 @@
     "key": "oblsud--tum.sudrf.ru|5|1|33-5585/2026",
     "number": "33-5585/2026",
     "next_check_at": "2026-12-18",
-    "reason": "http_504"
+    "reason": "daily_retry_limit"
    },
    {
     "key": "oblsud--tum.sudrf.ru|5|1|33-5644/2026",
@@ -2687,7 +2678,7 @@
     "key": "centralny--tum.sudrf.ru|1540005|1|2-9914/2026|2026-12-07",
     "number": "2-9914/2026",
     "next_check_at": "2026-12-18",
-    "reason": "http_504"
+    "reason": "daily_retry_limit"
    },
    {
     "key": "centralny--tum.sudrf.ru|1540005|1|2-8679/2026|2026-12-07",
@@ -6224,7 +6215,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "http_504"
+    "reason": "daily_retry_limit"
    },
    {
     "key": "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=252350272&case_uid=086b21e7-4569-427a-9dcf-09473949869b&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
@@ -6232,7 +6223,7 @@
     "reasons": [
      "text_waiting"
     ],
-    "reason": "http_504"
+    "reason": "daily_retry_limit"
    }
   ],
   "instances": {
@@ -6394,7 +6385,7 @@
    },
    "appeal|https://oblsud--tum.sudrf.ru/modules.php?case_id=11652858&case_uid=f6d4e952-98ef-4ad7-83d5-dfb3ceed2c36&delo_id=5&name=sud_delo&name_op=case&new=5&srv_num=1": {
     "stage": "appeal",
-    "reason": "http_504"
+    "reason": "daily_retry_limit"
    },
    "first_instance|https://ishimskygor--tum.sudrf.ru/modules.php?case_id=244613052&case_uid=a7468d51-9f16-4fec-8e0e-c778ba32d347&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
@@ -6574,7 +6565,7 @@
    },
    "first_instance|https://centralny--tum.sudrf.ru/modules.php?case_id=252350272&case_uid=086b21e7-4569-427a-9dcf-09473949869b&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1": {
     "stage": "first_instance",
-    "reason": "http_504"
+    "reason": "daily_retry_limit"
    }
   }
  },
