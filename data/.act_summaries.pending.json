@@ -3789,10 +3789,10 @@
     },
     "source_hash": "5153d40ed6b37ead12636e6e09627d917800cd50ea89577dac526452a81e50bd",
     "created_at": "2026-12-21T03:09:53+00:00",
-    "runs": 1,
-    "status": "http_400",
-    "executor": "github",
-    "retry_after": "2026-12-22T03:47:14+00:00",
+    "runs": 2,
+    "status": "ready",
+    "executor": "local",
+    "retry_after": "2026-12-24T03:45:57+00:00",
     "preparation": {
       "version": "full-act-v1",
       "source_hash": "5153d40ed6b37ead12636e6e09627d917800cd50ea89577dac526452a81e50bd",
@@ -3811,18 +3811,18 @@
       {
         "provider": "openrouter",
         "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-        "status": "http_400",
+        "status": "ready",
         "context_limit": 1000000,
         "input_token_upper_bound": 37297,
         "output_reserve": 1024,
         "token_estimate": "utf8_bytes_upper_bound"
-      },
-      {
-        "provider": "gigachat",
-        "status": "missing_key"
       }
     ],
     "refusal_rechecked": false,
-    "updated_at": "2026-12-21T03:47:14+00:00"
+    "updated_at": "2026-12-23T03:45:57+00:00",
+    "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+    "fallback": false,
+    "cached": false,
+    "summary": "Судебная коллегия подтвердила выводы апелляционной инстанции о том, что кредитный договор заключен надлежащим образом с использованием простой электронной подписи и средств аутентификации, доступных только истцу, что исключает отсутствие волеизъявления. Доводы о мошенничестве и недобросовестности банка отклонены, так как установлено нарушение истцом правил безопасности и передача доступа к телефону третьему лицу, а переоценка доказательств в кассационном порядке недопустима."
   }
 }
