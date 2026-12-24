@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-24T08:22:12+05:00",
+ "updated_at": "2026-12-24T12:10:41+05:00",
  "sources": {
   "cassation:7kas:total": {
    "counts": [
@@ -169,24 +169,24 @@
   }
  },
  "last_run": {
-  "at": "2026-12-24T08:22:12",
+  "at": "2026-12-24T12:10:42",
   "alerts": [],
-  "requests_ok": 4,
+  "requests_ok": 0,
   "requests_failed": 0,
   "requests_retried": 0,
   "cards_breaker_skipped": 0,
   "cards_breaker_unrequested": 0,
   "cards_breaker_recovered": 0,
   "cards_blocked": 0,
-  "cards_read": 4,
-  "cards_planned": 4,
+  "cards_read": 0,
+  "cards_planned": 0,
   "cards_read_today": 398,
   "cards_planned_today": 398,
-  "daily_attempts": 3,
+  "daily_attempts": 4,
   "instances": {
    "first_instance": {
-    "read": 4,
-    "planned": 4,
+    "read": 0,
+    "planned": 0,
     "read_today": 325,
     "planned_today": 325
    },
@@ -203,12 +203,7 @@
     "planned_today": 18
    }
   },
-  "latency": {
-   "n": 4,
-   "p50": 1.0,
-   "p90": 10.5,
-   "max": 10.5
-  },
+  "latency": {},
   "failure_latency": {},
   "fail_kinds": {},
   "breaker": {
@@ -230,7 +225,7 @@
   "courts_outage": 0,
   "cards_unreachable": 0,
   "cards_unread_other": 0,
-  "run_deadline_seconds": 3300.0,
+  "run_deadline_seconds": 1500.0,
   "run_deadline_reached": false,
   "fi_captcha": {
    "leninsky--tum.sudrf.ru": {
@@ -245,8 +240,8 @@
     "fallback_model": "nvidia/nemotron-3.5-super-vl:free",
     "fallback_used": false,
     "model_requests": [],
-    "at": "2026-12-24T08:21:07+05:00",
-    "status": "skipped_today",
+    "at": "2026-12-24T12:10:13+05:00",
+    "status": "skipped_retry_only",
     "max_attempts": 3,
     "attempts": [],
     "model_calls": 0,
@@ -330,8 +325,8 @@
     "fallback_model": "nvidia/nemotron-3.5-super-vl:free",
     "fallback_used": false,
     "model_requests": [],
-    "at": "2026-12-24T08:21:07+05:00",
-    "status": "skipped_today",
+    "at": "2026-12-24T12:10:13+05:00",
+    "status": "skipped_retry_only",
     "max_attempts": 3,
     "attempts": [],
     "model_calls": 0,
@@ -415,8 +410,8 @@
     "fallback_model": "nvidia/nemotron-3.5-super-vl:free",
     "fallback_used": false,
     "model_requests": [],
-    "at": "2026-12-24T08:21:07+05:00",
-    "status": "skipped_today",
+    "at": "2026-12-24T12:10:13+05:00",
+    "status": "skipped_retry_only",
     "max_attempts": 3,
     "attempts": [],
     "model_calls": 0,
@@ -1122,9 +1117,9 @@
   "date": "2026-12-24",
   "region": "tyumen",
   "waiting": 194,
-  "due": 3,
-  "planned": 2,
-  "read": 2,
+  "due": 1,
+  "planned": 0,
+  "read": 0,
   "unread": 0,
   "published": 0,
   "backfilled": 0,
@@ -2822,14 +2817,14 @@
    {
     "key": "kalininsky--tum.sudrf.ru|1540005|1|2-7997/2026|2026-12-21",
     "number": "2-7997/2026",
-    "next_check_at": "2026-12-24",
-    "reason": "checked"
+    "next_check_at": "2026-12-25",
+    "reason": "scheduled"
    },
    {
     "key": "kalininsky--tum.sudrf.ru|1540005|1|2-7748/2026|2026-12-22",
     "number": "2-7748/2026",
-    "next_check_at": "2026-12-24",
-    "reason": "checked"
+    "next_check_at": "2026-12-25",
+    "reason": "scheduled"
    },
    {
     "key": "kalininsky--tum.sudrf.ru|1540005|1|2-6776/2026|2026-12-22",
@@ -5755,13 +5750,13 @@
    {
     "key": "kalininsky--tum.sudrf.ru|1|2-7997/2026|21.12.2026",
     "number": "2-7997/2026",
-    "next_check_at": "2026-12-30",
+    "next_check_at": "2026-12-31",
     "reason": "scheduled"
    },
    {
     "key": "kalininsky--tum.sudrf.ru|1|2-7748/2026|22.12.2026",
     "number": "2-7748/2026",
-    "next_check_at": "2026-12-30",
+    "next_check_at": "2026-12-31",
     "reason": "scheduled"
    },
    {
@@ -6459,26 +6454,9 @@
  "card_refresh": {
   "date": "2026-12-24",
   "region": "tyumen",
-  "planned": 2,
-  "read": 2,
-  "items": [
-   {
-    "key": "first_instance|https://kalininsky--tum.sudrf.ru/modules.php?case_id=253270070&case_uid=c0cb6718-65fd-4f94-9abd-47c6b234e73a&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
-    "stage": "first_instance",
-    "reasons": [
-     "text_waiting"
-    ],
-    "reason": "checked"
-   },
-   {
-    "key": "first_instance|https://kalininsky--tum.sudrf.ru/modules.php?case_id=254065653&case_uid=6d9f87ad-669d-423f-8516-f5555116e17f&delo_id=1540005&name=sud_delo&name_op=case&new=0&srv_num=1",
-    "stage": "first_instance",
-    "reasons": [
-     "text_waiting"
-    ],
-    "reason": "checked"
-   }
-  ],
+  "planned": 0,
+  "read": 0,
+  "items": [],
   "instances": {
    "cassation": {
     "planned": 0,
@@ -6489,8 +6467,8 @@
     "read": 0
    },
    "first_instance": {
-    "planned": 2,
-    "read": 2
+    "planned": 0,
+    "read": 0
    }
   },
   "unread": 0
